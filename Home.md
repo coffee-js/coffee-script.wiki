@@ -39,4 +39,4 @@ To stay up-to-date with CoffeeScript, follow [[@coffeescript|http://twitter.com/
 
 ### Extensibility
 
-* [[Writing DSLs|[Extensibility] Writing DSLs]]1
+* [[Writing DSLs|[Extensibility] Writing DSLs]]
